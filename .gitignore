@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+.idea/
+.ipynb_checkpoints/
+.codex
+
+face_id_raw_clean/
+yolo_mobilefacenet_outputs/
+mobilefacenet_project/dataset_audit/high_conf_wrong_val/
+pi_export/pi_export/
+facebank_identity.npz

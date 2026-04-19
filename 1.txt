@@ -1,0 +1,317 @@
+                                               
+Epoch [1/90] train_loss=10.6198 train_acc=0.0000 train_top5=0.0000 val_loss=4.7574 val_acc=0.0351 val_top3=0.0948 val_top5=0.1670 lr=2.00e-04
+Saved best model {'val_acc': 0.03505154639175258, 'val_loss': 4.757400225609848, 'val_top3': 0.09484536082474226, 'val_top5': 0.1670103092783505}
+                                               
+Epoch [2/90] train_loss=9.4915 train_acc=0.0005 train_top5=0.0030 val_loss=3.9122 val_acc=0.1093 val_top3=0.2866 val_top5=0.4103 lr=2.00e-04
+Saved best model {'val_acc': 0.10927835051546392, 'val_loss': 3.912174605340073, 'val_top3': 0.2865979381443299, 'val_top5': 0.41030927835051545}
+                                               
+Epoch [3/90] train_loss=8.5985 train_acc=0.0025 train_top5=0.0127 val_loss=3.4316 val_acc=0.2206 val_top3=0.4454 val_top5=0.5423 lr=2.00e-04
+Saved best model {'val_acc': 0.22061855670103092, 'val_loss': 3.4315873794948932, 'val_top3': 0.44536082474226807, 'val_top5': 0.5422680412371134}
+                                               
+Epoch [4/90] train_loss=7.8310 train_acc=0.0117 train_top5=0.0411 val_loss=3.1428 val_acc=0.2928 val_top3=0.5196 val_top5=0.6433 lr=1.99e-04
+Saved best model {'val_acc': 0.2927835051546392, 'val_loss': 3.142787623651249, 'val_top3': 0.5195876288659794, 'val_top5': 0.643298969072165}
+                                               
+Epoch [5/90] train_loss=7.2987 train_acc=0.0264 train_top5=0.0868 val_loss=2.9121 val_acc=0.3381 val_top3=0.5835 val_top5=0.7052 lr=1.99e-04
+Saved best model {'val_acc': 0.33814432989690724, 'val_loss': 2.9120682691790396, 'val_top3': 0.5835051546391753, 'val_top5': 0.7051546391752578}
+                                               
+Epoch [6/90] train_loss=6.7429 train_acc=0.0508 train_top5=0.1452 val_loss=2.8066 val_acc=0.3856 val_top3=0.6289 val_top5=0.7278 lr=1.98e-04
+Saved best model {'val_acc': 0.38556701030927837, 'val_loss': 2.8066426326319114, 'val_top3': 0.6288659793814433, 'val_top5': 0.7278350515463917}
+                                               
+Epoch [7/90] train_loss=6.2574 train_acc=0.0640 train_top5=0.2173 val_loss=2.7353 val_acc=0.4309 val_top3=0.6433 val_top5=0.7485 lr=1.97e-04
+Saved best model {'val_acc': 0.4309278350515464, 'val_loss': 2.7353408351386945, 'val_top3': 0.643298969072165, 'val_top5': 0.7484536082474227}
+                                               
+Epoch [8/90] train_loss=5.8325 train_acc=0.1051 train_top5=0.2569 val_loss=2.7089 val_acc=0.4433 val_top3=0.6557 val_top5=0.7649 lr=1.97e-04
+Saved best model {'val_acc': 0.44329896907216493, 'val_loss': 2.708861260561599, 'val_top3': 0.6556701030927835, 'val_top5': 0.7649484536082474}
+                                               
+Epoch [9/90] train_loss=5.5264 train_acc=0.1310 train_top5=0.3051 val_loss=2.6268 val_acc=0.4742 val_top3=0.7010 val_top5=0.7938 lr=1.96e-04
+Saved best model {'val_acc': 0.4742268041237113, 'val_loss': 2.626818590065868, 'val_top3': 0.7010309278350515, 'val_top5': 0.7938144329896907}
+                                               
+Epoch [10/90] train_loss=5.1459 train_acc=0.1599 train_top5=0.3706 val_loss=2.5493 val_acc=0.4928 val_top3=0.7113 val_top5=0.8021 lr=1.95e-04
+Saved best model {'val_acc': 0.4927835051546392, 'val_loss': 2.5492629768922157, 'val_top3': 0.711340206185567, 'val_top5': 0.8020618556701031}
+                                               
+Epoch [11/90] train_loss=4.8425 train_acc=0.1893 train_top5=0.4350 val_loss=2.5683 val_acc=0.5134 val_top3=0.7361 val_top5=0.8124 lr=1.93e-04
+Saved best model {'val_acc': 0.51340206185567, 'val_loss': 2.5683356929071173, 'val_top3': 0.7360824742268042, 'val_top5': 0.8123711340206186}
+                                               
+Epoch [12/90] train_loss=4.6896 train_acc=0.2117 train_top5=0.4457 val_loss=2.5049 val_acc=0.5340 val_top3=0.7546 val_top5=0.8144 lr=1.92e-04
+Saved best model {'val_acc': 0.534020618556701, 'val_loss': 2.504877111100659, 'val_top3': 0.7546391752577319, 'val_top5': 0.8144329896907216}
+                                               
+Epoch [13/90] train_loss=4.2760 train_acc=0.2635 train_top5=0.5299 val_loss=2.4902 val_acc=0.5423 val_top3=0.7526 val_top5=0.8433 lr=1.91e-04
+Saved best model {'val_acc': 0.5422680412371134, 'val_loss': 2.490225154837382, 'val_top3': 0.7525773195876289, 'val_top5': 0.843298969072165}
+                                               
+Epoch [14/90] train_loss=4.0782 train_acc=0.2701 train_top5=0.5574 val_loss=2.4935 val_acc=0.5629 val_top3=0.7608 val_top5=0.8371 lr=1.89e-04
+Saved best model {'val_acc': 0.5628865979381443, 'val_loss': 2.4935247411432955, 'val_top3': 0.7608247422680412, 'val_top5': 0.8371134020618557}
+                                               
+Epoch [15/90] train_loss=3.8735 train_acc=0.3289 train_top5=0.5802 val_loss=2.4715 val_acc=0.5691 val_top3=0.7732 val_top5=0.8495 lr=1.88e-04
+Saved best model {'val_acc': 0.5690721649484536, 'val_loss': 2.471523749951235, 'val_top3': 0.7731958762886598, 'val_top5': 0.8494845360824742}
+                                               
+Epoch [16/90] train_loss=3.6095 train_acc=0.3746 train_top5=0.6249 val_loss=2.4370 val_acc=0.5814 val_top3=0.7711 val_top5=0.8536 lr=1.86e-04
+Saved best model {'val_acc': 0.5814432989690722, 'val_loss': 2.436959305006204, 'val_top3': 0.7711340206185567, 'val_top5': 0.8536082474226804}
+                                               
+Epoch [17/90] train_loss=3.4420 train_acc=0.3975 train_top5=0.6508 val_loss=2.4189 val_acc=0.6062 val_top3=0.7979 val_top5=0.8557 lr=1.85e-04
+Saved best model {'val_acc': 0.6061855670103092, 'val_loss': 2.418859549650212, 'val_top3': 0.797938144329897, 'val_top5': 0.8556701030927835}
+                                               
+Epoch [18/90] train_loss=3.3868 train_acc=0.4086 train_top5=0.6675 val_loss=2.3760 val_acc=0.6289 val_top3=0.7897 val_top5=0.8619 lr=1.83e-04
+Saved best model {'val_acc': 0.6288659793814433, 'val_loss': 2.375993276379772, 'val_top3': 0.7896907216494845, 'val_top5': 0.8618556701030928}
+                                               
+Epoch [19/90] train_loss=3.2418 train_acc=0.4142 train_top5=0.6878 val_loss=2.4242 val_acc=0.6268 val_top3=0.7856 val_top5=0.8619 lr=1.81e-04
+                                               
+Epoch [20/90] train_loss=3.1428 train_acc=0.4594 train_top5=0.6959 val_loss=2.3769 val_acc=0.6392 val_top3=0.7979 val_top5=0.8557 lr=1.79e-04
+Saved best model {'val_acc': 0.6391752577319587, 'val_loss': 2.376946559394758, 'val_top3': 0.797938144329897, 'val_top5': 0.8556701030927835}
+                                               
+Epoch [21/90] train_loss=3.0495 train_acc=0.4878 train_top5=0.7254 val_loss=2.4033 val_acc=0.6433 val_top3=0.8041 val_top5=0.8619 lr=1.77e-04
+Saved best model {'val_acc': 0.643298969072165, 'val_loss': 2.4032621590132566, 'val_top3': 0.8041237113402062, 'val_top5': 0.8618556701030928}
+                                               
+Epoch [22/90] train_loss=2.6668 train_acc=0.5178 train_top5=0.7574 val_loss=2.4088 val_acc=0.6268 val_top3=0.8082 val_top5=0.8557 lr=1.75e-04
+                                               
+Epoch [23/90] train_loss=2.6795 train_acc=0.5228 train_top5=0.7655 val_loss=2.3652 val_acc=0.6454 val_top3=0.8082 val_top5=0.8804 lr=1.73e-04
+Saved best model {'val_acc': 0.6453608247422681, 'val_loss': 2.3652397145930024, 'val_top3': 0.8082474226804124, 'val_top5': 0.8804123711340206}
+                                               
+Epoch [24/90] train_loss=2.6891 train_acc=0.5411 train_top5=0.7665 val_loss=2.3495 val_acc=0.6619 val_top3=0.8041 val_top5=0.8598 lr=1.70e-04
+Saved best model {'val_acc': 0.6618556701030928, 'val_loss': 2.3494744035386548, 'val_top3': 0.8041237113402062, 'val_top5': 0.8597938144329897}
+                                               
+Epoch [25/90] train_loss=2.6624 train_acc=0.5360 train_top5=0.7706 val_loss=2.2822 val_acc=0.6763 val_top3=0.8247 val_top5=0.8742 lr=1.68e-04
+Saved best model {'val_acc': 0.6762886597938145, 'val_loss': 2.2822193244068893, 'val_top3': 0.8247422680412371, 'val_top5': 0.8742268041237113}
+                                               
+Epoch [26/90] train_loss=2.3715 train_acc=0.5838 train_top5=0.8010 val_loss=2.2992 val_acc=0.6598 val_top3=0.8062 val_top5=0.8639 lr=1.65e-04
+                                               
+Epoch [27/90] train_loss=2.3873 train_acc=0.5985 train_top5=0.8061 val_loss=2.1722 val_acc=0.6887 val_top3=0.8247 val_top5=0.8825 lr=1.63e-04
+Saved best model {'val_acc': 0.688659793814433, 'val_loss': 2.172182198652287, 'val_top3': 0.8247422680412371, 'val_top5': 0.8824742268041237}
+                                               
+Epoch [28/90] train_loss=2.3533 train_acc=0.6000 train_top5=0.8157 val_loss=2.2063 val_acc=0.6722 val_top3=0.8268 val_top5=0.8845 lr=1.60e-04
+                                               
+Epoch [29/90] train_loss=2.2493 train_acc=0.6081 train_top5=0.8320 val_loss=2.1621 val_acc=0.6928 val_top3=0.8392 val_top5=0.8969 lr=1.58e-04
+Saved best model {'val_acc': 0.6927835051546392, 'val_loss': 2.1620809004478847, 'val_top3': 0.8391752577319588, 'val_top5': 0.8969072164948454}
+                                               
+Epoch [30/90] train_loss=2.2502 train_acc=0.6147 train_top5=0.8228 val_loss=2.1550 val_acc=0.6990 val_top3=0.8268 val_top5=0.8887 lr=1.55e-04
+Saved best model {'val_acc': 0.6989690721649484, 'val_loss': 2.1550293465250547, 'val_top3': 0.8268041237113402, 'val_top5': 0.8886597938144329}
+                                               
+Epoch [31/90] train_loss=2.1966 train_acc=0.6355 train_top5=0.8365 val_loss=2.1269 val_acc=0.7010 val_top3=0.8412 val_top5=0.8948 lr=1.52e-04
+Saved best model {'val_acc': 0.7010309278350515, 'val_loss': 2.1268526018280345, 'val_top3': 0.8412371134020619, 'val_top5': 0.8948453608247423}
+                                               
+Epoch [32/90] train_loss=2.1552 train_acc=0.6442 train_top5=0.8365 val_loss=2.1638 val_acc=0.6866 val_top3=0.8454 val_top5=0.8866 lr=1.49e-04
+                                               
+Epoch [33/90] train_loss=2.1355 train_acc=0.6376 train_top5=0.8391 val_loss=2.1237 val_acc=0.7052 val_top3=0.8474 val_top5=0.8990 lr=1.47e-04
+Saved best model {'val_acc': 0.7051546391752578, 'val_loss': 2.123707318060177, 'val_top3': 0.8474226804123711, 'val_top5': 0.8989690721649485}
+                                               
+Epoch [34/90] train_loss=1.9970 train_acc=0.6655 train_top5=0.8594 val_loss=2.1324 val_acc=0.7134 val_top3=0.8495 val_top5=0.8907 lr=1.44e-04
+Saved best model {'val_acc': 0.7134020618556701, 'val_loss': 2.1323924403829673, 'val_top3': 0.8494845360824742, 'val_top5': 0.8907216494845361}
+                                               
+Epoch [35/90] train_loss=1.9973 train_acc=0.6670 train_top5=0.8594 val_loss=2.0975 val_acc=0.7196 val_top3=0.8577 val_top5=0.9010 lr=1.41e-04
+Saved best model {'val_acc': 0.7195876288659794, 'val_loss': 2.097474033316386, 'val_top3': 0.8577319587628865, 'val_top5': 0.9010309278350516}
+                                               
+Epoch [36/90] train_loss=1.9235 train_acc=0.6832 train_top5=0.8624 val_loss=2.1068 val_acc=0.7093 val_top3=0.8515 val_top5=0.8969 lr=1.38e-04
+                                               
+Epoch [37/90] train_loss=1.8404 train_acc=0.6898 train_top5=0.8777 val_loss=2.1157 val_acc=0.7093 val_top3=0.8495 val_top5=0.8928 lr=1.35e-04
+                                               
+Epoch [38/90] train_loss=1.7869 train_acc=0.7071 train_top5=0.8792 val_loss=2.1107 val_acc=0.7155 val_top3=0.8474 val_top5=0.8866 lr=1.32e-04
+                                               
+Epoch [39/90] train_loss=1.7720 train_acc=0.6995 train_top5=0.8777 val_loss=2.1074 val_acc=0.7031 val_top3=0.8495 val_top5=0.8928 lr=1.29e-04
+                                               
+Epoch [40/90] train_loss=1.7943 train_acc=0.7081 train_top5=0.8761 val_loss=2.0843 val_acc=0.7175 val_top3=0.8536 val_top5=0.9010 lr=1.26e-04
+                                               
+Epoch [41/90] train_loss=1.7186 train_acc=0.7228 train_top5=0.8898 val_loss=2.1305 val_acc=0.7196 val_top3=0.8433 val_top5=0.8928 lr=1.23e-04
+                                               
+Epoch [42/90] train_loss=1.7751 train_acc=0.7239 train_top5=0.8863 val_loss=2.0792 val_acc=0.7258 val_top3=0.8577 val_top5=0.9010 lr=1.19e-04
+Saved best model {'val_acc': 0.7257731958762886, 'val_loss': 2.0791611777138463, 'val_top3': 0.8577319587628865, 'val_top5': 0.9010309278350516}
+                                               
+Epoch [43/90] train_loss=1.7366 train_acc=0.7218 train_top5=0.8858 val_loss=2.0822 val_acc=0.7216 val_top3=0.8598 val_top5=0.8928 lr=1.16e-04
+                                               
+Epoch [44/90] train_loss=1.7245 train_acc=0.7213 train_top5=0.8919 val_loss=2.0768 val_acc=0.7237 val_top3=0.8639 val_top5=0.8969 lr=1.13e-04
+                                               
+Epoch [45/90] train_loss=1.6349 train_acc=0.7533 train_top5=0.8914 val_loss=2.0699 val_acc=0.7299 val_top3=0.8577 val_top5=0.9010 lr=1.10e-04
+Saved best model {'val_acc': 0.7298969072164948, 'val_loss': 2.069938371599335, 'val_top3': 0.8577319587628865, 'val_top5': 0.9010309278350516}
+                                               
+Epoch [46/90] train_loss=1.6110 train_acc=0.7431 train_top5=0.9020 val_loss=2.0722 val_acc=0.7320 val_top3=0.8495 val_top5=0.8969 lr=1.07e-04
+Saved best model {'val_acc': 0.7319587628865979, 'val_loss': 2.0721967554583993, 'val_top3': 0.8494845360824742, 'val_top5': 0.8969072164948454}
+                                               
+Epoch [47/90] train_loss=1.5781 train_acc=0.7594 train_top5=0.9015 val_loss=2.0426 val_acc=0.7320 val_top3=0.8557 val_top5=0.8907 lr=1.04e-04
+Saved best model {'val_acc': 0.7319587628865979, 'val_loss': 2.0426193755926545, 'val_top3': 0.8556701030927835, 'val_top5': 0.8907216494845361}
+                                               
+Epoch [48/90] train_loss=1.5520 train_acc=0.7462 train_top5=0.9096 val_loss=2.0598 val_acc=0.7443 val_top3=0.8577 val_top5=0.9031 lr=1.01e-04
+Saved best model {'val_acc': 0.7443298969072165, 'val_loss': 2.0597814862261115, 'val_top3': 0.8577319587628865, 'val_top5': 0.9030927835051547}
+                                               
+Epoch [49/90] train_loss=1.5585 train_acc=0.7589 train_top5=0.9056 val_loss=2.0507 val_acc=0.7443 val_top3=0.8722 val_top5=0.9010 lr=9.75e-05
+Saved best model {'val_acc': 0.7443298969072165, 'val_loss': 2.050668929286839, 'val_top3': 0.8721649484536083, 'val_top5': 0.9010309278350516}
+                                               
+Epoch [50/90] train_loss=1.5124 train_acc=0.7680 train_top5=0.9122 val_loss=2.0576 val_acc=0.7423 val_top3=0.8639 val_top5=0.8969 lr=9.44e-05
+                                               
+Epoch [51/90] train_loss=1.5646 train_acc=0.7548 train_top5=0.9071 val_loss=2.0113 val_acc=0.7485 val_top3=0.8680 val_top5=0.9031 lr=9.13e-05
+Saved best model {'val_acc': 0.7484536082474227, 'val_loss': 2.0113280478212023, 'val_top3': 0.8680412371134021, 'val_top5': 0.9030927835051547}
+                                               
+Epoch [52/90] train_loss=1.5148 train_acc=0.7690 train_top5=0.9152 val_loss=2.0127 val_acc=0.7464 val_top3=0.8680 val_top5=0.9052 lr=8.82e-05
+                                               
+Epoch [53/90] train_loss=1.4464 train_acc=0.7756 train_top5=0.9234 val_loss=1.9894 val_acc=0.7546 val_top3=0.8680 val_top5=0.9031 lr=8.52e-05
+Saved best model {'val_acc': 0.7546391752577319, 'val_loss': 1.9894042956460383, 'val_top3': 0.8680412371134021, 'val_top5': 0.9030927835051547}
+                                               
+Epoch [54/90] train_loss=1.4166 train_acc=0.7756 train_top5=0.9284 val_loss=1.9912 val_acc=0.7381 val_top3=0.8680 val_top5=0.9052 lr=8.22e-05
+                                               
+Epoch [55/90] train_loss=1.3620 train_acc=0.7954 train_top5=0.9299 val_loss=1.9804 val_acc=0.7443 val_top3=0.8784 val_top5=0.9155 lr=7.92e-05
+                                               
+Epoch [56/90] train_loss=1.4588 train_acc=0.7731 train_top5=0.9203 val_loss=1.9683 val_acc=0.7485 val_top3=0.8763 val_top5=0.9216 lr=7.63e-05
+                                               
+Epoch [57/90] train_loss=1.3540 train_acc=0.8086 train_top5=0.9279 val_loss=2.0227 val_acc=0.7423 val_top3=0.8722 val_top5=0.9093 lr=7.34e-05
+                                               
+Epoch [58/90] train_loss=1.4488 train_acc=0.7782 train_top5=0.9168 val_loss=2.0138 val_acc=0.7361 val_top3=0.8742 val_top5=0.9052 lr=7.05e-05
+                                               
+Epoch [59/90] train_loss=1.3573 train_acc=0.7964 train_top5=0.9294 val_loss=1.9664 val_acc=0.7464 val_top3=0.8825 val_top5=0.9113 lr=6.77e-05
+                                               
+Epoch [60/90] train_loss=1.3292 train_acc=0.8005 train_top5=0.9365 val_loss=1.9667 val_acc=0.7505 val_top3=0.8763 val_top5=0.9052 lr=6.50e-05
+                                               
+Epoch [61/90] train_loss=1.3082 train_acc=0.7959 train_top5=0.9381 val_loss=1.9890 val_acc=0.7505 val_top3=0.8742 val_top5=0.9010 lr=6.23e-05
+                                               
+Epoch [62/90] train_loss=1.3235 train_acc=0.8091 train_top5=0.9315 val_loss=1.9769 val_acc=0.7588 val_top3=0.8680 val_top5=0.9113 lr=5.97e-05
+Saved best model {'val_acc': 0.7587628865979381, 'val_loss': 1.9768775762970914, 'val_top3': 0.8680412371134021, 'val_top5': 0.911340206185567}
+                                               
+Epoch [63/90] train_loss=1.3546 train_acc=0.8020 train_top5=0.9335 val_loss=1.9791 val_acc=0.7670 val_top3=0.8701 val_top5=0.9093 lr=5.71e-05
+Saved best model {'val_acc': 0.7670103092783506, 'val_loss': 1.979066847525921, 'val_top3': 0.8701030927835052, 'val_top5': 0.9092783505154639}
+                                               
+Epoch [64/90] train_loss=1.2489 train_acc=0.8142 train_top5=0.9406 val_loss=1.9786 val_acc=0.7567 val_top3=0.8701 val_top5=0.9196 lr=5.46e-05
+                                               
+Epoch [65/90] train_loss=1.3061 train_acc=0.8102 train_top5=0.9396 val_loss=1.9851 val_acc=0.7505 val_top3=0.8680 val_top5=0.9134 lr=5.21e-05
+                                               
+Epoch [66/90] train_loss=1.3667 train_acc=0.8091 train_top5=0.9269 val_loss=1.9919 val_acc=0.7526 val_top3=0.8722 val_top5=0.9052 lr=4.98e-05
+                                               
+Epoch [67/90] train_loss=1.3167 train_acc=0.7980 train_top5=0.9310 val_loss=1.9773 val_acc=0.7485 val_top3=0.8742 val_top5=0.9113 lr=4.75e-05
+                                               
+Epoch [68/90] train_loss=1.2712 train_acc=0.8152 train_top5=0.9360 val_loss=1.9602 val_acc=0.7381 val_top3=0.8763 val_top5=0.9134 lr=4.53e-05
+                                               
+Epoch [69/90] train_loss=1.1570 train_acc=0.8335 train_top5=0.9538 val_loss=1.9697 val_acc=0.7485 val_top3=0.8722 val_top5=0.9031 lr=4.31e-05
+                                               
+Epoch [70/90] train_loss=1.1784 train_acc=0.8340 train_top5=0.9492 val_loss=1.9420 val_acc=0.7546 val_top3=0.8763 val_top5=0.9072 lr=4.11e-05
+                                               
+Epoch [71/90] train_loss=1.2312 train_acc=0.8091 train_top5=0.9457 val_loss=1.9390 val_acc=0.7608 val_top3=0.8742 val_top5=0.8969 lr=3.91e-05
+                                               
+Epoch [72/90] train_loss=1.1984 train_acc=0.8198 train_top5=0.9487 val_loss=1.9589 val_acc=0.7526 val_top3=0.8763 val_top5=0.9052 lr=3.72e-05
+                                               
+Epoch [73/90] train_loss=1.2277 train_acc=0.8213 train_top5=0.9518 val_loss=1.9537 val_acc=0.7526 val_top3=0.8784 val_top5=0.9010 lr=3.54e-05
+                                               
+Epoch [74/90] train_loss=1.2474 train_acc=0.8203 train_top5=0.9462 val_loss=1.9589 val_acc=0.7485 val_top3=0.8763 val_top5=0.9093 lr=3.37e-05
+                                               
+Epoch [75/90] train_loss=1.1776 train_acc=0.8376 train_top5=0.9533 val_loss=1.9523 val_acc=0.7526 val_top3=0.8784 val_top5=0.9093 lr=3.21e-05
+                                               
+Epoch [76/90] train_loss=1.2512 train_acc=0.8223 train_top5=0.9396 val_loss=1.9440 val_acc=0.7546 val_top3=0.8742 val_top5=0.9155 lr=3.05e-05
+                                               
+Epoch [77/90] train_loss=1.2113 train_acc=0.8208 train_top5=0.9482 val_loss=1.9362 val_acc=0.7588 val_top3=0.8784 val_top5=0.9175 lr=2.91e-05
+                                               
+Epoch [78/90] train_loss=1.1871 train_acc=0.8305 train_top5=0.9492 val_loss=1.9290 val_acc=0.7546 val_top3=0.8866 val_top5=0.9155 lr=2.78e-05
+                                               
+Epoch [79/90] train_loss=1.2216 train_acc=0.8218 train_top5=0.9503 val_loss=1.9248 val_acc=0.7546 val_top3=0.8845 val_top5=0.9134 lr=2.66e-05
+                                               
+Epoch [80/90] train_loss=1.1867 train_acc=0.8239 train_top5=0.9528 val_loss=1.9289 val_acc=0.7567 val_top3=0.8845 val_top5=0.9113 lr=2.54e-05
+                                               
+Epoch [81/90] train_loss=1.1988 train_acc=0.8335 train_top5=0.9431 val_loss=1.9413 val_acc=0.7567 val_top3=0.8825 val_top5=0.9155 lr=2.44e-05
+                                               
+Epoch [82/90] train_loss=1.2032 train_acc=0.8330 train_top5=0.9497 val_loss=1.9364 val_acc=0.7567 val_top3=0.8804 val_top5=0.9175 lr=2.35e-05
+                                               
+Epoch [83/90] train_loss=1.2355 train_acc=0.8310 train_top5=0.9442 val_loss=1.9287 val_acc=0.7485 val_top3=0.8784 val_top5=0.9155 lr=2.27e-05
+                                               
+Epoch [84/90] train_loss=1.1741 train_acc=0.8310 train_top5=0.9528 val_loss=1.9280 val_acc=0.7546 val_top3=0.8825 val_top5=0.9134 lr=2.20e-05
+                                               
+Epoch [85/90] train_loss=1.1212 train_acc=0.8381 train_top5=0.9614 val_loss=1.9245 val_acc=0.7546 val_top3=0.8804 val_top5=0.9113 lr=2.14e-05
+                                               
+Epoch [86/90] train_loss=1.1638 train_acc=0.8437 train_top5=0.9503 val_loss=1.9294 val_acc=0.7608 val_top3=0.8784 val_top5=0.9113 lr=2.09e-05
+                                               
+Epoch [87/90] train_loss=1.1661 train_acc=0.8340 train_top5=0.9487 val_loss=1.9267 val_acc=0.7546 val_top3=0.8784 val_top5=0.9155 lr=2.05e-05
+                                               
+Epoch [88/90] train_loss=1.2216 train_acc=0.8264 train_top5=0.9472 val_loss=1.9260 val_acc=0.7567 val_top3=0.8784 val_top5=0.9134 lr=2.02e-05
+Early stopping: no val improvement for 25 epochs
+Training finished. Best val acc: 0.7670103092783506 Best val loss: 1.979066847525921
+RUN_DIR: /mnt/c/Users/Bronliva/PycharmProjects/PythonProject/mobilefacenet_project/runs
+
+Facebank-style validation
+{'centroid_top1': 0.7608247399330139, 'centroid_top3': 0.8680412173271179, 'centroid_top5': 0.915463924407959, 'nearest_image_top1': 0.7484536170959473, 'nearest_image_top3': 0.8061855435371399, 'nearest_image_top5': 0.8268041014671326}
+correct score mean/min: 0.6290065050125122 0.2522575855255127
+wrong score mean/max: 0.4301578998565674 0.6898987293243408
+Danh gia: co the export/test tren Pi.
+
+/tmp/ipykernel_2545/4000385864.py:58: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+For migrations of users: 
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+see https://github.com/pytorch/ao/issues/2259 for more details
+  quant_backbone = torch.quantization.quantize_dynamic(cpu_backbone, {nn.Linear}, dtype=torch.qint8).eval()
+/tmp/ipykernel_2545/4000385864.py:59: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+For migrations of users: 
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+see https://github.com/pytorch/ao/issues/2259 for more details
+  quant_classifier = torch.quantization.quantize_dynamic(cpu_classifier, {nn.Linear}, dtype=torch.qint8).eval()
+/tmp/ipykernel_2545/4000385864.py:65: UserWarning: # 'dynamic_axes' is not recommended when dynamo=True, and may lead to 'torch._dynamo.exc.UserError: Constraints violated.' Supply the 'dynamic_shapes' argument instead if export is unsuccessful.
+  torch.onnx.export(
+W0419 18:16:28.514000 2545 site-packages/torch/onnx/_internal/exporter/_compat.py:133] Setting ONNX exporter to use operator set version 18 because the requested opset_version 17 is a lower version than we have implementations for. Automatic version conversion will be performed, which may not be successful at converting to the requested version. If version conversion is unsuccessful, the opset version of the exported model will be kept at 18. Please consider setting opset_version >=18 to leverage latest ONNX features
+[torch.onnx] Obtain model graph for `EmbeddingOnly([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `EmbeddingOnly([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decompositions...
+/home/bronliva/miniconda3/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+The model version conversion is not supported by the onnxscript version converter and fallback is enabled. The model will be converted using the onnx C API (target version: 17).
+Failed to convert the model to the target version 17 using the ONNX C API. The model was not modified
+Traceback (most recent call last):
+  File "/home/bronliva/miniconda3/lib/python3.13/site-packages/onnxscript/version_converter/__init__.py", line 120, in call
+    converted_proto = _c_api_utils.call_onnx_api(
+        func=_partial_convert_version, model=model
+    )
+  File "/home/bronliva/miniconda3/lib/python3.13/site-packages/onnxscript/version_converter/_c_api_utils.py", line 65, in call_onnx_api
+    result = func(proto)
+  File "/home/bronliva/miniconda3/lib/python3.13/site-packages/onnxscript/version_converter/__init__.py", line 115, in _partial_convert_version
+    return onnx.version_converter.convert_version(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        proto, target_version=self.target_version
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/bronliva/miniconda3/lib/python3.13/site-packages/onnx/version_converter.py", line 39, in convert_version
+    converted_model_str = C.convert_version(model_str, target_version)
+RuntimeError: /github/workspace/onnx/version_converter/adapters/axes_input_to_attribute.h:68: adapt: Assertion `node->hasAttribute(kaxes)` failed: No initializer or constant input to node found
+[torch.onnx] Run decompositions... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Optimize the ONNX graph...
+/tmp/ipykernel_2545/4000385864.py:74: UserWarning: # 'dynamic_axes' is not recommended when dynamo=True, and may lead to 'torch._dynamo.exc.UserError: Constraints violated.' Supply the 'dynamic_shapes' argument instead if export is unsuccessful.
+  torch.onnx.export(
+W0419 18:16:32.453000 2545 site-packages/torch/onnx/_internal/exporter/_compat.py:133] Setting ONNX exporter to use operator set version 18 because the requested opset_version 17 is a lower version than we have implementations for. Automatic version conversion will be performed, which may not be successful at converting to the requested version. If version conversion is unsuccessful, the opset version of the exported model will be kept at 18. Please consider setting opset_version >=18 to leverage latest ONNX features
+Applied 101 of general pattern rewrite rules.
+[torch.onnx] Optimize the ONNX graph... ✅
+[torch.onnx] Obtain model graph for `ClassifierOnly([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `ClassifierOnly([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decompositions...
+/home/bronliva/miniconda3/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+[torch.onnx] Run decompositions... ✅
+[torch.onnx] Translate the graph into ONNX...
+The model version conversion is not supported by the onnxscript version converter and fallback is enabled. The model will be converted using the onnx C API (target version: 17).
+Failed to convert the model to the target version 17 using the ONNX C API. The model was not modified
+Traceback (most recent call last):
+  File "/home/bronliva/miniconda3/lib/python3.13/site-packages/onnxscript/version_converter/__init__.py", line 120, in call
+    converted_proto = _c_api_utils.call_onnx_api(
+        func=_partial_convert_version, model=model
+    )
+  File "/home/bronliva/miniconda3/lib/python3.13/site-packages/onnxscript/version_converter/_c_api_utils.py", line 65, in call_onnx_api
+    result = func(proto)
+  File "/home/bronliva/miniconda3/lib/python3.13/site-packages/onnxscript/version_converter/__init__.py", line 115, in _partial_convert_version
+    return onnx.version_converter.convert_version(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        proto, target_version=self.target_version
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/bronliva/miniconda3/lib/python3.13/site-packages/onnx/version_converter.py", line 39, in convert_version
+    converted_model_str = C.convert_version(model_str, target_version)
+RuntimeError: /github/workspace/onnx/version_converter/adapters/axes_input_to_attribute.h:68: adapt: Assertion `node->hasAttribute(kaxes)` failed: No initializer or constant input to node found
+[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Optimize the ONNX graph...
+Applied 101 of general pattern rewrite rules.
+[torch.onnx] Optimize the ONNX graph... ✅
+ONNX export: ok
+Exported Pi files to: /mnt/c/Users/Bronliva/PycharmProjects/PythonProject/mobilefacenet_project/runs/pi_export
+metadata.json 1 KB
+mobilefacenet_backbone_dynamic_int8_linear_state.pth 2088 KB
+mobilefacenet_classifier_dynamic_int8_linear_state.pth 17 KB
+mobilefacenet_classifier_pi.onnx 305 KB
+mobilefacenet_classifier_pi.onnx.data 2078 KB
+mobilefacenet_classifier_pi.ts 280 KB
+mobilefacenet_embedding_pi.onnx 301 KB
+mobilefacenet_embedding_pi.onnx.data 2062 KB
+mobilefacenet_embedding_pi.ts 264 KB
